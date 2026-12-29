@@ -1,6 +1,6 @@
 # FO4 LudoTrace — Project Context
 
-Canonical instructions for this repo. `CLAUDE.md` points here.
+Canonical instructions for this repo. `CLAUDE.md` imports it.
 
 ## What we're building
 A Fallout 4 mod that writes a JSON character snapshot after each play session.
@@ -169,3 +169,13 @@ Read it before adding new events or touching file I/O.
 ## Issues & PRs
 
 GitHub, single remote (`github.com/ludotrace/fallout4`). Issues and PRs both via `gh` (`gh issue create/list`, `gh pr create`) — pass `--repo ludotrace/fallout4` if running outside a clone.
+
+All changes go through a branch + PR, never directly to `main`. Branch naming:
+`<type>/<short-description>`.
+Write `Resolves #N` only for an issue the PR fully resolves; for anything less write
+`Part of #N`. Give every issue one type label when you file it: `bug`, `enhancement`,
+`documentation`, or `question`.
+
+This repo is public, so its docs stand alone: no paths outside the repo, no issue numbers
+from other repos. Docs state what is true now. Git history and closed issues hold how it got
+that way.
